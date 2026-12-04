@@ -1,0 +1,20 @@
+{
+  "sourceRevision": "0f3024788f1ea23e66f58e83c4de52311aff0f41",
+  "files": [
+    {
+      "sourcePath": "static/img/ss1.png",
+      "path": "docs/screenshots/original/ss1.png",
+      "sha256": "cf053cda0c8e2686423477a2465589dea94e9171b4a044a54eb194f6645f8d9a"
+    },
+    {
+      "sourcePath": "static/img/ss2.png",
+      "path": "docs/screenshots/original/ss2.png",
+      "sha256": "5c253ab53222cd070a35fd91ee62ecf5faf421266c5a3be858a4794dcc994d01"
+    },
+    {
+      "sourcePath": "static/img/ss3.png",
+      "path": "docs/screenshots/original/ss3.png",
+      "sha256": "efc9c558e9e018c19b5747ac8da62ee32824366598204eba34c9707a642d3f79"
+    }
+  ]
+}

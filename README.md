@@ -4,6 +4,23 @@ Blackjack game built with Nuxt, Vue, Vuetify, and TypeScript. Vue components use
 
 Visit official game at: [Black Jack Game](https://jaimegonzalezjr.com/games/blackjack/).
 
+<!-- original-version -->
+## Original version
+
+<img src="docs/screenshots/original/ss1.png" alt="Original Blackjack interface" width="320" />
+
+Earlier screenshots are preserved here; current screenshots remain below.
+
+<details>
+<summary>More original screenshots</summary>
+
+<img src="docs/screenshots/original/ss2.png" alt="Original Blackjack screenshot 2" width="320" />
+
+<img src="docs/screenshots/original/ss3.png" alt="Original Blackjack screenshot 3" width="320" />
+
+</details>
+<!-- /original-version -->
+
 ## Built With
 * Nuxt 4 and Vue 3
 * Vuetify 3
@@ -33,7 +50,7 @@ Betting chips, hand actions, results, and the leaderboard stay on the blackjack 
 
 Desktop layouts show the leaderboard beside the hands. On smaller screens, the leaderboard expands inline below the game. Split hands wrap into two columns on phones and tablets.
 
-## Screenshots
+## Current screenshots
 
 These screenshots come from the browser tests with seeded hands and synthetic player accounts.
 
